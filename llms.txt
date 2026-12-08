@@ -1,0 +1,29 @@
+# FlowStrong Product Guide
+
+> Independent, affiliate-funded price and value page about FlowStrong, a once-daily capsule dietary supplement marketed for prostate wellness in the USA. Not the manufacturer or seller. Facts checked 8 December 2026.
+
+## Key facts
+- Serving: one veggie capsule daily; 30 capsules per bottle.
+- Cost: about $2.63, $2.30 or $1.63 per day for 2, 3 or 6 bottles.
+- Refund deductions: shipping and handling, return postage and a processing fee of up to 20%.
+- No clinical trial of the finished product was found.
+- Listed ingredients: Saw Palmetto Extract; Pumpkin Seed Extract; Stinging Nettle (leaf); Tomato Powder (lycopene source); Pygeum Africanum Bark; Zinc
+- Package prices shown: 2 Bottles $79/bottle (Shipping), 3 Bottles $69/bottle (FREE Shipping), 6 Bottles $49/bottle (FREE Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://flowstrong-usa.vercel.app/): overview and product information
+- [Ingredients](https://flowstrong-usa.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://flowstrong-usa.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://flowstrong-usa.vercel.app/#pricing): package options
+- [FAQ](https://flowstrong-usa.vercel.app/#faq): 10 questions
+- [Sources](https://flowstrong-usa.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://flowstrong-usa.vercel.app/privacy-policy/)
+- [Terms of Use](https://flowstrong-usa.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://flowstrong-usa.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://flowstrong-usa.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://flowstrong-usa.vercel.app/shipping-policy/)
+- [Refund Policy](https://flowstrong-usa.vercel.app/refund-policy/)
